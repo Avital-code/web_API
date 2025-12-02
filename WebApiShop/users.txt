@@ -1,6 +1,7 @@
 {"id":0,"UserId":"shifi@gmail.com","Password":"12345","FirstName":"sssss","LastName":"bbbbbbb"}
 {"id":0,"Email":"shifi@gmail.com","Password":"12345","FirstName":"s","LastName":"fdhdfxhydfhjn"}
 {"id":3,"Email":"shifi@gmail.com","Password":"12345","FirstName":"s","LastName":"b"}
+<<<<<<< HEAD
 {"id":0,"Email":"shifi@gmail.com","Password":"1234","FirstName":"ss","LastName":"bb"}
 {"id":5,"Email":"shifi@gmail.com","Password":"1234","FirstName":"ss","LastName":"bb"}
 {"id":6,"Email":"shifi@gmail.com","Password":"1234","FirstName":"ss","LastName":"bb"}
@@ -31,3 +32,5 @@
 {"id":31,"Email":"yael@gmail","Password":"koiyohk564*UY\u0026^","FirstName":"ytj","LastName":"ytejy"}
 {"id":32,"Email":"yael@gmail","Password":"koiyohk564*UY\u0026^","FirstName":"ytj","LastName":"ytejy"}
 {"id":33,"Email":"1234@as.j","Password":"avital10!","FirstName":"hh","LastName":"bn"}
+=======
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926

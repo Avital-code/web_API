@@ -1,5 +1,9 @@
 ﻿
+<<<<<<< HEAD
 async function GetIn() {
+=======
+async function user() {
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
     const username = document.querySelector("#userName");
     const password = document.querySelector("#pass")
     const firstName = document.querySelector("#firstName")
@@ -23,19 +27,30 @@ async function GetIn() {
                 body: JSON.stringify(newUser)
             });
         if (response.ok) {
+<<<<<<< HEAD
             const data = await response.json();
+=======
+            const data = await response;
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
             sessionStorage.setItem("User", JSON.stringify(data))
             console.log('Post data:', data);
             alert("המשתמש נרשם בהצלחה")
         }
+<<<<<<< HEAD
         else if (response.status == 400) {
             alert(`❗Your password is too weak`)
         }
+=======
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
         else {
             throw new Error(`HTTP error! status"${response.status}"`)
         }
     }
+<<<<<<< HEAD
     catch (e) {
+=======
+     catch (e) {
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
         console.log(e)
     }
     localStorage.setItem("user", JSON.stringify(newUser));
@@ -43,7 +58,10 @@ async function GetIn() {
     let currentUser = JSON.parse(userObject);
 }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
 async function login() {
     const username = document.querySelector("#userName1");
     const password = document.querySelector("#pass1")
@@ -77,6 +95,7 @@ async function login() {
     }
 }
 
+<<<<<<< HEAD
 document.addEventListener('DOMContentLoaded', () => {
     const button = document.getElementById('checkPasswordButton')
     if (button) {
@@ -138,5 +157,7 @@ async function CheckPasswordStrength() {
 
 
 
+=======
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
 
 

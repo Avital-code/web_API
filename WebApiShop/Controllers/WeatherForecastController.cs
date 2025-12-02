@@ -1,7 +1,13 @@
+<<<<<<< HEAD
 ﻿using Enteties;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApiShop
+=======
+using Microsoft.AspNetCore.Mvc;
+
+namespace WebApiShop.Controllers
+>>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
 {
     [ApiController]
     [Route("[controller]")]

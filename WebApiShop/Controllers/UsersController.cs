@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using System.Text.Json;
-
-// For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+using Entities;
+using Services;
+using System.Threading.Tasks;
 
 namespace WebApiShop.Controllers
 {
@@ -9,81 +9,56 @@ namespace WebApiShop.Controllers
     [ApiController]
     public class UsersController : ControllerBase
     {
-        // GET: api/<UsersController>
+        private readonly IUsersService _usersService;
+        private readonly IPasswordServices _passwordServices;
 
-        // GET: api/<UsersController>
-        [HttpGet]
-        public IEnumerable<string> Get()
+        public UsersController(IUsersService usersService, IPasswordServices passwordServices)
         {
-            return new string[] { "value1", "value2" };
+            _usersService = usersService;
+            _passwordServices = passwordServices;
         }
 
-        // GET api/<UsersController>/5
-        [HttpGet("{id}")]
-        public string Get(int id)
-        {
-            return "value";
-        }
+        // TODO: Implement GetAll method
+        // [HttpGet]
+        // public async Task<ActionResult<IEnumerable<User>>> GetAll()
 
-        // POST api/<UsersController>
-        //List<users> user = new List<users>();
-        string filePath = "M:\\WebApi\\WebApiShop\\WebApiShop\\users.txt";
+        // TODO: Implement GetById method
+        // [HttpGet("{id}")]
+        // public async Task<ActionResult<User>> GetById(int id)
+
         [HttpPost]
-        public ActionResult<Users> Post([FromBody] Users value)
+        public async Task<ActionResult<User>> Post([FromBody] User value)
         {
-            int numberOfUsers = System.IO.File.ReadLines(filePath).Count();
-            value.id = numberOfUsers + 1;
-            string userJson = JsonSerializer.Serialize(value);
-            System.IO.File.AppendAllText(filePath, userJson + Environment.NewLine);
-            return CreatedAtAction(nameof(Get), new { id = value.id }, value);
+            User? user = await _usersService.AddNewUser(value);
+            if (user == null)
+                return BadRequest("Password is too weak");
+            return CreatedAtAction(nameof(Post), new { id = user.Id }, user);
         }
 
-        [HttpPost ("login")]
-        public ActionResult<Users> login([FromBody] UpdateUser value)
+        [HttpPost("login")]
+        public async Task<ActionResult<User>> Login([FromBody] UpdateUser value)
         {
-            using (StreamReader reader = System.IO.File.OpenText(filePath))
+            User? user = await _usersService.Login(value);
+            if (user != null)
             {
-                string? currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-                    Users user = JsonSerializer.Deserialize<Users>(currentUserInFile);
-                    if (user.Email == value.Email && user.Password == value.Password)
-                        return CreatedAtAction(nameof(Get), new { id = user.id }, user);
-                }
+                return Ok(user);
             }
-            return NoContent();
+            return Unauthorized("Invalid email or password");
         }
 
-        // PUT api/<UsersController>/5
         [HttpPut("{id}")]
-        public void Put(int id, [FromBody] Users userToUpdate)
+        public async Task<IActionResult> UpdateUser(int id, [FromBody] User userToUpdate)
         {
-            string textToReplace = string.Empty;
-            using (StreamReader reader = System.IO.File.OpenText(filePath))
+            bool isSuccessful = await _usersService.UpdateUser(id, userToUpdate);
+            if (isSuccessful)
             {
-                string currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-
-                    Users user = JsonSerializer.Deserialize<Users>(currentUserInFile);
-                    if (user.id == id)
-                        textToReplace = currentUserInFile;
-                }
+                return Ok(userToUpdate);
             }
-
-            if (textToReplace != string.Empty)
-            {
-                string text = System.IO.File.ReadAllText(filePath);
-                text = text.Replace(textToReplace, JsonSerializer.Serialize(userToUpdate));
-                System.IO.File.WriteAllText(filePath, text);
-            }
-
+            return NotFound($"User with ID {id} not found");
         }
 
-        // DELETE api/<UsersController>/5
-        [HttpDelete("{id}")]
-        public void Delete(int id)
-        {
-        }
+        // TODO: Implement Delete method
+        // [HttpDelete("{id}")]
+        // public async Task<IActionResult> Delete(int id)
     }
 }

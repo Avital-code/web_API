@@ -19,7 +19,7 @@ namespace Repositories
         }
 
 
-        public async Task<User?> login(UpdateUser value)
+        public async Task<User?> Login(UpdateUser value)
         {
             User? user = await _apiShopContext.Users
                 .FirstOrDefaultAsync(u => u.Email == value.Email && u.Password == value.Password);

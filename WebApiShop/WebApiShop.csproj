@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-﻿<Project Sdk="Microsoft.NET.Sdk.Web">
-=======
 <Project Sdk="Microsoft.NET.Sdk.Web">
->>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
 
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
@@ -10,15 +6,4 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-<<<<<<< HEAD
-  <ItemGroup>
-    <PackageReference Include="zxcvbn-core" Version="8.0.0-beta0002" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\UsersServicies\Services.csproj" />
-  </ItemGroup>
-
-=======
->>>>>>> 2af8f0e94e341ff55e70c5581ac1443b7ee5b926
 </Project>

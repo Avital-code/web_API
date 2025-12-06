@@ -1,74 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\WebApiShop\\",
+  "WorkspaceRootPath": "M:\\WebApi\\WebApiShop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\wwwroot\\home.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\wwwroot\\home.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\controllers\\passwordscontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\controllers\\passwordscontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\controllers\\iuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\controllers\\iuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\controllers\\ipasswordscontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\controllers\\ipasswordscontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|d:\\webapishop\\usersrepository\\api_shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|solutionrelative:usersrepository\\api_shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78F97D51-0A62-45C6-968E-54A00147B4B1}|Enteties\\Enteties.csproj|d:\\webapishop\\enteties\\passentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78F97D51-0A62-45C6-968E-54A00147B4B1}|Enteties\\Enteties.csproj|solutionrelative:enteties\\passentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|d:\\webapishop\\usersservicies\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|solutionrelative:usersservicies\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|d:\\webapishop\\usersrepository\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|solutionrelative:usersrepository\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|d:\\webapishop\\usersrepository\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|solutionrelative:usersrepository\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|d:\\webapishop\\usersrepository\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35630338-D95E-4AB3-8BE1-E76EA60BC976}|UsersRepository\\Repositories.csproj|solutionrelative:usersrepository\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78F97D51-0A62-45C6-968E-54A00147B4B1}|Enteties\\Enteties.csproj|d:\\webapishop\\enteties\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78F97D51-0A62-45C6-968E-54A00147B4B1}|Enteties\\Enteties.csproj|solutionrelative:enteties\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|d:\\webapishop\\usersservicies\\passwordservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|solutionrelative:usersservicies\\passwordservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|d:\\webapishop\\webapishop\\wwwroot\\update.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\wwwroot\\update.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\wwwroot\\update.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|d:\\webapishop\\usersservicies\\ipasswordservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|solutionrelative:usersservicies\\ipasswordservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|d:\\webapishop\\usersservicies\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{27025A1A-87BF-4B7A-AE03-382A15154FC7}|UsersServicies\\Services.csproj|solutionrelative:usersservicies\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\wwwroot\\update.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\wwwroot\\update.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|m:\\webapi\\webapishop\\webapishop\\wwwroot\\home.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B97857D-2393-411A-91A8-A957064C4B90}|WebApiShop\\WebApiShop.csproj|solutionrelative:webapishop\\wwwroot\\home.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,224 +46,115 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PasswordsControler.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Controllers\\PasswordsControler.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\PasswordsControler.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Controllers\\PasswordsControler.cs",
-              "RelativeToolTip": "WebApiShop\\Controllers\\PasswordsControler.cs",
-              "ViewState": "AgIAACAAAACwWOc13DMowCgAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T16:21:37.339Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\UsersController.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "WebApiShop\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAACIAAACY45mDEYQawDYAAABRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T07:13:03.042Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IUsersController.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Controllers\\IUsersController.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\IUsersController.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Controllers\\IUsersController.cs",
-              "RelativeToolTip": "WebApiShop\\Controllers\\IUsersController.cs",
-              "ViewState": "AgIAAAAAAAAAKrRsb5YvwAwAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-02T14:59:49.984Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "WebApiShop\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAkAAACAqwNYk3QtwBYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-02T14:58:55.774Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Program.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Program.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Program.cs",
-              "RelativeToolTip": "WebApiShop\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T18:15:09.857Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IPasswordsControler.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\Controllers\\IPasswordsControler.cs",
-              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\IPasswordsControler.cs",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\Controllers\\IPasswordsControler.cs",
-              "RelativeToolTip": "WebApiShop\\Controllers\\IPasswordsControler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T17:25:50.472Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "API_shopContext.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersRepository\\API_shopContext.cs",
-              "RelativeDocumentMoniker": "UsersRepository\\API_shopContext.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersRepository\\API_shopContext.cs",
-              "RelativeToolTip": "UsersRepository\\API_shopContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:53:35.012Z",
+              "Title": "users.txt",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\users.txt",
+              "RelativeDocumentMoniker": "WebApiShop\\users.txt",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\users.txt",
+              "RelativeToolTip": "WebApiShop\\users.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-29T17:57:46.482Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "PassEntity.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\Enteties\\PassEntity.cs",
-              "RelativeDocumentMoniker": "Enteties\\PassEntity.cs",
-              "ToolTip": "D:\\WebApiShop\\Enteties\\PassEntity.cs",
-              "RelativeToolTip": "Enteties\\PassEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T16:37:23.811Z",
-              "EditorCaption": ""
+              "Title": ".editorconfig",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\.editorconfig",
+              "RelativeDocumentMoniker": "WebApiShop\\.editorconfig",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\.editorconfig",
+              "RelativeToolTip": "WebApiShop\\.editorconfig",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-29T12:04:45.473Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "UsersService.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersServicies\\UsersService.cs",
-              "RelativeDocumentMoniker": "UsersServicies\\UsersService.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersServicies\\UsersService.cs",
-              "RelativeToolTip": "UsersServicies\\UsersService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBAAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:24:11.557Z",
-              "EditorCaption": ""
+              "Title": "home.html",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\home.html",
+              "RelativeDocumentMoniker": "WebApiShop\\wwwroot\\home.html",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\home.html",
+              "RelativeToolTip": "WebApiShop\\wwwroot\\home.html",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-10T12:48:22.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UsersRepository.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersRepository\\UsersRepository.cs",
-              "RelativeDocumentMoniker": "UsersRepository\\UsersRepository.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersRepository\\UsersRepository.cs",
-              "RelativeToolTip": "UsersRepository\\UsersRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T18:10:58.312Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Repositories.csproj",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersRepository\\Repositories.csproj",
-              "RelativeDocumentMoniker": "UsersRepository\\Repositories.csproj",
-              "ToolTip": "D:\\WebApiShop\\UsersRepository\\Repositories.csproj",
-              "RelativeToolTip": "UsersRepository\\Repositories.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-01T17:50:11.809Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "IUsersRepository.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersRepository\\IUsersRepository.cs",
-              "RelativeDocumentMoniker": "UsersRepository\\IUsersRepository.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersRepository\\IUsersRepository.cs",
-              "RelativeToolTip": "UsersRepository\\IUsersRepository.cs",
-              "ViewState": "AgIAAAAAAAAAffThUpwKwAgAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:20:22.455Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\Enteties\\User.cs",
-              "RelativeDocumentMoniker": "Enteties\\User.cs",
-              "ToolTip": "D:\\WebApiShop\\Enteties\\User.cs",
-              "RelativeToolTip": "Enteties\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:16:56.26Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 4,
               "Title": "update.js",
-              "DocumentMoniker": "D:\\WebApiShop\\WebApiShop\\wwwroot\\update.js",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\update.js",
               "RelativeDocumentMoniker": "WebApiShop\\wwwroot\\update.js",
-              "ToolTip": "D:\\WebApiShop\\WebApiShop\\wwwroot\\update.js",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\update.js",
               "RelativeToolTip": "WebApiShop\\wwwroot\\update.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-11-13T16:26:06.065Z"
+              "WhenOpened": "2025-10-23T12:42:31.848Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "passwordServices.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersServicies\\passwordServices.cs",
-              "RelativeDocumentMoniker": "UsersServicies\\passwordServices.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersServicies\\passwordServices.cs",
-              "RelativeToolTip": "UsersServicies\\passwordServices.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBEAAAAQAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "update.html",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\update.html",
+              "RelativeDocumentMoniker": "WebApiShop\\wwwroot\\update.html",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\update.html",
+              "RelativeToolTip": "WebApiShop\\wwwroot\\update.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-23T12:24:18.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateUser.cs",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\UpdateUser.cs",
+              "RelativeDocumentMoniker": "WebApiShop\\UpdateUser.cs",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\UpdateUser.cs",
+              "RelativeToolTip": "WebApiShop\\UpdateUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T16:39:31.052Z"
+              "WhenOpened": "2025-10-23T10:21:36.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IpasswordServices.cs",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersServicies\\IpasswordServices.cs",
-              "RelativeDocumentMoniker": "UsersServicies\\IpasswordServices.cs",
-              "ToolTip": "D:\\WebApiShop\\UsersServicies\\IpasswordServices.cs",
-              "RelativeToolTip": "UsersServicies\\IpasswordServices.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "home.js",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\home.js",
+              "RelativeDocumentMoniker": "WebApiShop\\wwwroot\\home.js",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\wwwroot\\home.js",
+              "RelativeToolTip": "WebApiShop\\wwwroot\\home.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-10T12:50:08.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.cs",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\Users.cs",
+              "RelativeDocumentMoniker": "WebApiShop\\Users.cs",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\Users.cs",
+              "RelativeToolTip": "WebApiShop\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T17:26:09.735Z"
+              "WhenOpened": "2025-10-21T17:12:54.948Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Services.csproj",
-              "DocumentMoniker": "D:\\WebApiShop\\UsersServicies\\Services.csproj",
-              "RelativeDocumentMoniker": "UsersServicies\\Services.csproj",
-              "ToolTip": "D:\\WebApiShop\\UsersServicies\\Services.csproj",
-              "RelativeToolTip": "UsersServicies\\Services.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-12T17:20:14.874Z",
-              "EditorCaption": ""
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "M:\\WebApi\\WebApiShop\\WebApiShop\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApiShop\\Controllers\\UsersController.cs",
+              "ToolTip": "M:\\WebApi\\WebApiShop\\WebApiShop\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApiShop\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T07:13:03.042Z"
             }
           ]
         }

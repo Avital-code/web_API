@@ -1,4 +1,0 @@
-M:\WebApi\WebApiShop\WebApiShop\wwwroot\update.html
-M:\WebApi\WebApiShop\WebApiShop\wwwroot\home.html
-M:\WebApi\WebApiShop\WebApiShop\wwwroot\update.js
-M:\WebApi\WebApiShop\WebApiShop\wwwroot\home.js

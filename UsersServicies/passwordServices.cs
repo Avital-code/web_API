@@ -8,7 +8,7 @@ using Enteties;
 
 namespace Services
 {
-    public class passwordServices : IpasswordServices
+    public class PasswordServices : IPasswordServices
     {
         public PassEntity GetStrength(string password)
         {

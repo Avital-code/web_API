@@ -2,7 +2,7 @@
 
 namespace Services
 {
-    public interface IpasswordServices
+    public interface IPasswordServices
     {
         PassEntity GetStrength(string password);
     }

@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace WebApiShop
 {
-    public interface IPasswordsControler
+    public interface IPasswordsController
     {
         ActionResult<PassEntity> CheckPasswordStrength([FromBody] string pass);
         void Delete(int id);

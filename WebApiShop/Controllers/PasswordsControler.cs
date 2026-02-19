@@ -9,10 +9,10 @@ namespace WebApiShop
 {
     [Route("api/passwords")]
     [ApiController]
-    public class PasswordsControler : ControllerBase, IPasswordsControler
+    public class PasswordsController : ControllerBase, IPasswordsControllerer
     {
-        IpasswordServices _iPasswordService;
-        public PasswordsControler(IpasswordServices iPasswordControler)
+        IPasswordServices _passwordService;
+        public PasswordsController(IPasswordServices passwordService)
         {
             _iPasswordService = iPasswordControler;
         }
